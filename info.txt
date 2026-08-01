@@ -1,0 +1,8 @@
+Git is a Version Control System (VCS) used to track changes in code and files.
+
+It helps you:
+
+Keep track of all changes
+Restore older versions of code
+Work with multiple developers
+Manage projects safely
