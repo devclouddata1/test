@@ -6,3 +6,4 @@ Keep track of all changes
 Restore older versions of code
 Work with multiple developers
 Manage projects safely
+host the application code on central repo caled github then build image pkg/artifact is deployed on AWS EC2 instance
